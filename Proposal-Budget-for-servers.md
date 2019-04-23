@@ -1,0 +1,1 @@
+Proposal to pay out 12 monthly payments of 1200 Aurn to pay for the servers every month.
